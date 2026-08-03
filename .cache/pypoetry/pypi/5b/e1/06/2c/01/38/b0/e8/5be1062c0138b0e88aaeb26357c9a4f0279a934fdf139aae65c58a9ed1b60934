@@ -1,0 +1,1 @@
+9999999999{"name": "django-js-reverse", "version": "0.9.1", "summary": "Javascript url handling for Django that doesn't hurt.", "platform": "", "requires_dist": ["Django (>=1.5)"], "requires_python": null, "files": [], "_cache_version": "1.0.0"}

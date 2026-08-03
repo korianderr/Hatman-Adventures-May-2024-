@@ -1,0 +1,1 @@
+9999999999{"name": "cfl-common", "version": "6.37.3", "summary": "", "platform": null, "requires_dist": ["django ==3.2.20", "djangorestframework ==3.13.1", "django-two-factor-auth ==1.13.2", "django-countries ==7.3.1", "pyjwt ==2.6.0", "pgeocode ==0.4.0"], "requires_python": "", "files": [], "_cache_version": "1.0.0"}

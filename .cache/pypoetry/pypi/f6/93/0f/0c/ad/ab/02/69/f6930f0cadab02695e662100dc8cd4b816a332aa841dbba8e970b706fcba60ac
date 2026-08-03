@@ -1,0 +1,1 @@
+9999999999{"name": "django-otp", "version": "1.2.4", "summary": "A pluggable framework for adding two-factor authentication to Django using one-time passwords.", "platform": null, "requires_dist": ["django>=3.2", "qrcode; extra == 'qrcode'"], "requires_python": ">=3.7", "files": [], "_cache_version": "1.0.0"}

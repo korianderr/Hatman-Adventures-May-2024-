@@ -1,0 +1,1 @@
+9999999999{"name": "pgeocode", "version": "0.4.0", "summary": "Approximate geocoding", "platform": null, "requires_dist": ["requests", "numpy", "pandas", "thefuzz ; extra == 'fuzzy'"], "requires_python": ">=3.8", "files": [], "_cache_version": "1.0.0"}
